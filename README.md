@@ -13,7 +13,7 @@
 
 <img src="https://img.shields.io/badge/status-open_for_new_projects-2EA043?style=flat-square" alt="Open for new projects" />
 <img src="https://img.shields.io/badge/clients-France_·_Canada-121A2E?style=flat-square" alt="Clients in France and Canada" />
-<img src="https://komarev.com/ghpvc/?username=stackmatrixdev&label=profile%20views&color=E0460A&style=flat-square" alt="Profile views" />
+<img src="https://komarev.com/ghpvc/?username=mdsifatislam-dev&label=profile%20views&color=E0460A&style=flat-square" alt="Profile views" />
 
 </div>
 
@@ -95,10 +95,10 @@ The stack is chosen per project, based on what fits your product best.
 ## 📊 GitHub activity
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=stackmatrixdev&theme=tokyonight" width="100%" alt="Profile details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=mdsifatislam-dev&theme=tokyonight" width="100%" alt="Profile details" />
   <br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=stackmatrixdev&theme=tokyonight" width="49%" alt="GitHub stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stackmatrixdev&theme=tokyonight" width="49%" alt="Most used languages" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=mdsifatislam-dev&theme=tokyonight" width="49%" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mdsifatislam-dev&theme=tokyonight" width="49%" alt="Most used languages" />
 </div>
 
 <details>
@@ -106,8 +106,8 @@ The stack is chosen per project, based on what fits your product best.
 <br/>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stackmatrixdev/stackmatrixdev/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/stackmatrixdev/stackmatrixdev/output/snake.svg" width="100%" alt="Contribution snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake.svg" width="100%" alt="Contribution snake animation" />
   </picture>
 </p>
 </details>

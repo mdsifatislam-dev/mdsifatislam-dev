@@ -1,7 +1,7 @@
 <div align="center">
 
 <a href="https://velstation.com">
-  <img src="./assets/banner.svg" width="100%" alt="VelStation. Md Sifat Islam, founder. Custom web apps, SaaS and AI automation." />
+  <img src="./assets/banner-v2.svg" width="100%" alt="VelStation. Md Sifat Islam, founder. Custom web apps, SaaS and AI automation." />
 </a>
 
 <br/>

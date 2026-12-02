@@ -101,16 +101,13 @@ The stack is chosen per project, based on what fits your product best.
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=mdsifatislam-dev&theme=tokyonight" width="49%" alt="Most used languages" />
 </div>
 
-<details>
-<summary><b>🐍 Watch the contribution snake</b></summary>
-<br/>
+<h3 align="center">🐍 Contribution snake</h3>
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake.svg" width="100%" alt="Contribution snake animation" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake-dark.svg?v=2" />
+    <img src="https://raw.githubusercontent.com/mdsifatislam-dev/mdsifatislam-dev/output/snake.svg?v=2" width="100%" alt="Contribution snake animation" />
   </picture>
 </p>
-</details>
 
 ## 📁 Case studies
 

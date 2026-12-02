@@ -111,7 +111,7 @@ The stack is chosen per project, based on what fits your product best.
 
 ## 📁 Case studies
 
-Real client case studies we published on **[velstation.com](https://velstation.com)** soon.
+Real client case studies we published on **[velstation.com](https://velstation.com)**.
 
 ## 📬 Let's work together
 

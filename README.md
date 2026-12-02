@@ -1,101 +1,130 @@
-
 <div align="center">
 
-# 🚀 Hi there, I'm MD. SiFaT isLaM 
-### Full-Stack Developer | Cybersecurity Enthusiast | Open Source Contributor
+<a href="https://velstation.com">
+  <img src="./assets/banner.svg" width="100%" alt="VelStation. Md Sifat Islam, founder. Custom web apps, SaaS and AI automation." />
+</a>
 
-[![Views](https://komarev.com/ghpvc/?username=stackmatrixdev&label=Profile%20Views&color=0e75b6&style=flat-square)](https://github.com/stackmatrixdev)
-[![Twitter Follow](https://img.shields.io/twitter/follow/stackmatrixdev?style=social)](https://twitter.com/mdsifatislamdev)
+<br/>
 
-<img src="https://media.giphy.com/media/v1.Y2lkPTc5MGI3NjExcjZ6ajF1NXliNHJtcTNtYWw2Y2liamk0bXZjcm9rM3Z3Z2V3bmM3NyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/66M6ZwJkTLYikvhrqZ/giphy.gif" width="300">
+<a href="https://velstation.com"><img src="https://img.shields.io/badge/velstation.com-121A2E?style=for-the-badge&logo=googlechrome&logoColor=FF801A" alt="Website" /></a>
+<a href="mailto:contact@velstation.com"><img src="https://img.shields.io/badge/contact@velstation.com-E0460A?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/company/velstation"><img src="https://img.shields.io/badge/VelStation-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="VelStation on LinkedIn" /></a>
+<a href="https://linkedin.com/in/developermdsifatislam"><img src="https://img.shields.io/badge/Md_Sifat_Islam-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Md Sifat Islam on LinkedIn" /></a>
 
----
+<img src="https://img.shields.io/badge/status-open_for_new_projects-2EA043?style=flat-square" alt="Open for new projects" />
+<img src="https://img.shields.io/badge/clients-France_·_Canada-121A2E?style=flat-square" alt="Clients in France and Canada" />
+<img src="https://komarev.com/ghpvc/?username=stackmatrixdev&label=profile%20views&color=E0460A&style=flat-square" alt="Profile views" />
 
 </div>
 
-## 📖 About Me
+## 👋 About me
 
-I am a dedicated **Full-Stack Developer** focused on building robust, scalable, and high-performance web applications. My expertise lies in crafting seamless end-to-end solutions while maintaining a deep interest in **Cybersecurity**. I love integrating security-first mindsets into my development process and am constantly exploring new ways to build more secure digital environments.
+I'm a full-stack developer and the founder of **[VelStation](https://velstation.com)**, a small studio that builds custom web apps, SaaS products and AI automation for businesses. For over a year I've been building long-term projects for clients in **France** and **Canada**.
 
-- ⚡ **Learning:** Advanced Penetration Testing & Cloud Security (AWS/DigitalOcean).
-- 🤝 **Open to:** Collaborating on innovative Full-Stack projects or Security research.
-- 💬 **Ask me about:** JavaScript, Python, Dart, or how to secure your web apps.
+My way of working is simple: **listen first, give honest advice, then build.** You see progress at every step, and when the project is done you get **100% of the source code and full ownership**.
 
----
+## 🧩 What I build
 
-## 🛠️ My Tech Stack
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>🌐 Web apps &amp; SaaS</h3>
+      Dashboards, portals, booking and admin systems, multi-user SaaS. Built with React, Next.js, NestJS and Django.
+    </td>
+    <td width="33%" valign="top">
+      <h3>🤖 AI automation</h3>
+      Workflows that remove manual work: n8n pipelines, AI agents, RAG chatbots on your own documents, Python integrations.
+    </td>
+    <td width="33%" valign="top">
+      <h3>📱 Mobile apps</h3>
+      Cross-platform iOS and Android apps with Flutter, connected to the same back-end as your web app.
+    </td>
+  </tr>
+</table>
 
-### 💻 Development
-<p>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-</p>
-
-### 🌐 Frameworks & Libraries
-<p>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring-6DB33F?style=for-the-badge&logo=spring&logoColor=white" />
-  <img src="https://img.shields.io/badge/MUI-007FFF?style=for-the-badge&logo=mui&logoColor=white" />
-</p>
-
-### 🛡️ Cybersecurity & Tools
-<p>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" />
-  <img src="https://img.shields.io/badge/Burp_Suite-FF6633?style=for-the-badge&logo=burp-suite&logoColor=white" />
-  <img src="https://img.shields.io/badge/Metasploit-000000?style=for-the-badge&logo=metasploit&logoColor=white" />
-  <img src="https://img.shields.io/badge/Red_Hat-EE0000?style=for-the-badge&logo=red-hat&logoColor=white" />
-  <img src="https://img.shields.io/badge/Tor-7D4698?style=for-the-badge&logo=tor-browser&logoColor=white" />
-</p>
-
-### ☁️ Cloud & Databases
-<p>
-  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white" />
-  <img src="https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-</p>
-
----
-
-## 📈 GitHub Statistics
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=stackmatrixdev&show_icons=true&theme=vision-friendly-dark&hide_border=true&count_private=true" alt="GitHub Stats" height="180" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=stackmatrixdev&layout=compact&theme=vision-friendly-dark&hide_border=true" alt="Top Langs" height="180" />
-  <br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=stackmatrixdev&theme=vision-friendly-dark&hide_border=true" alt="GitHub Streak" />
-</div>
-
----
-
-## 📊 Activity Graph
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=stackmatrixdev&theme=dracula&hide_border=true&area=true" width="100%" />
-</div>
-
----
-
-## 📬 Let's Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/developermdsifatislam)
-[![Telegram](https://img.shields.io/badge/Telegram-26A8ED?style=for-the-badge&logo=telegram&logoColor=white)](https://telegram.me/root_lovs)
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:contact@mdsifatislam.dev)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://mdsifatislam.dev)
-
-</div>
+## 🛠️ How I work
 
 <p align="center">
-  <i>"Code is like humor. When you have to explain it, it’s bad."</i><br>
-  <b>Happy Coding! 🚀</b>
+  <img src="./assets/process.svg" width="100%" alt="How I work: research, UI design, front-end, back-end, deploy and test, full source code handover." />
 </p>
 
+<details>
+<summary><b>See each step in detail</b></summary>
+<br/>
+
+| Step | What happens |
+| :-- | :-- |
+| **1. Research** | I study your goal, your users and similar products before writing any code. |
+| **2. UI design** | You see and approve the screens first, so there are no surprises later. |
+| **3. Front-end** | The interface is built and shared with you as it grows. |
+| **4. Back-end** | Database, APIs, logins, payments and integrations. |
+| **5. Deploy + test** | The app goes live, then I fix bugs and test it in the real environment. |
+| **6. Handover** | You get the full source code and ownership. More work only when you ask for it. |
+
+Already have a design or a back-end? I skip the steps you don't need.
+
+</details>
+
+## ⚡ Tech stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,django,nodejs,nestjs,react,nextjs,ts,tailwind,flutter,dart,postgres,mongodb,firebase,docker,aws,linux&perline=8" alt="Tech stack icons" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" alt="n8n" />
+  <img src="https://img.shields.io/badge/AI_Agents-121A2E?style=for-the-badge&logo=probot&logoColor=FF801A" alt="AI Agents" />
+  <img src="https://img.shields.io/badge/RAG-121A2E?style=for-the-badge&logo=databricks&logoColor=FF801A" alt="RAG" />
+  <img src="https://img.shields.io/badge/REST_APIs-121A2E?style=for-the-badge&logo=postman&logoColor=FF801A" alt="REST APIs" />
+</p>
+
+<details>
+<summary><b>Which stack for which project?</b></summary>
+<br/>
+
+| Project | Stack I usually pick |
+| :-- | :-- |
+| Web app or SaaS | Next.js / React + NestJS or Django |
+| AI automation | Python + n8n + AI agents, RAG when your data matters |
+| Mobile app | Flutter + Django or NestJS API |
+
+The stack is chosen per project, based on what fits your product best.
+
+</details>
+
+## 📊 GitHub activity
+
+<div align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=stackmatrixdev&theme=tokyonight" width="100%" alt="Profile details" />
+  <br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=stackmatrixdev&theme=tokyonight" width="49%" alt="GitHub stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=stackmatrixdev&theme=tokyonight" width="49%" alt="Most used languages" />
+</div>
+
+<details>
+<summary><b>🐍 Watch the contribution snake</b></summary>
+<br/>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/stackmatrixdev/stackmatrixdev/output/snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/stackmatrixdev/stackmatrixdev/output/snake.svg" width="100%" alt="Contribution snake animation" />
+  </picture>
+</p>
+</details>
+
+## 📁 Case studies
+
+Real client case studies are on the way and will be published on **[velstation.com](https://velstation.com)** soon.
+
+## 📬 Let's work together
+
+<div align="center">
+
+Have an idea for a web app, SaaS or automation? Tell me about it. The first conversation is free, and you'll get honest advice even if we don't end up working together.
+
+<a href="mailto:contact@velstation.com"><img src="https://img.shields.io/badge/Start_a_project-E0460A?style=for-the-badge" alt="Start a project" /></a>
+<a href="https://velstation.com"><img src="https://img.shields.io/badge/Visit_velstation.com-121A2E?style=for-the-badge&logo=googlechrome&logoColor=FF801A" alt="Visit velstation.com" /></a>
+
+<sub><b>Connection first. Code second.</b></sub>
+
+</div>
